@@ -77,3 +77,26 @@ console.log(firstEvenNumber); // Output: 2
 const numbers6 = [5, 2, 9, 1, 5, 6];
 numbers6.sort((a, b) => a - b);
 console.log(numbers6); // Output: [1, 2, 5, 5, 6, 9]
+
+// reduce method
+// - Reducing an array to a single value
+const numbers7 = [1, 2, 3, 4, 5];
+const sum = numbers7.reduce((accumulator, currentValue) => accumulator + currentValue, 0);
+console.log(sum); // Output: 15
+
+// includes method
+// - Checking if an array contains a specific value
+const fruits4 = ["apple", "banana", "cherry"];
+const hasBanana = fruits4.includes("banana");
+console.log(hasBanana); // Output: true
+// seperate the elements of an array into a string
+const fruits5 = ["apple", "banana", "cherry"];
+const fruitString = fruits5.join(", ");
+console.log(fruitString); // Output: "apple, banana, cherry"
+
+// Rest and Spread Operator
+
+function sum(...numbers: number[]) {
+   return numbers.reduce((total, num) => total + num, 0);
+}
+console.log(sum(1, 2, 3, 4, 5));

@@ -52,7 +52,16 @@ const duplexStream = new Duplex({
 });
 
 // Pipe the duplex stream to process.stdout
-duplexStream.pipe(process.stdout);
-const readableStream = fs.createReadStream('input.txt');
-readableStream.pipe(duplexStream);
+// duplexStream.pipe(process.stdout);
+// const readableStream = fs.createReadStream('input.txt');
+// readableStream.pipe(duplexStream);
 
+// Backpressure - when the data is produced faster then it can be consumed
+
+const readable = fs.createReadStream('input.txt');
+
+const writable = fs.createWriteStream('output.txt');
+
+readable.on('data', (chunk) => {
+  writable.write(chunk);
+});

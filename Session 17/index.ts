@@ -142,3 +142,17 @@ setTimeout(() => {
 }, 1000);
 
 console.log("End");
+
+// Rest and Spread Operator
+
+function sum(...numbers: number[]) {
+   return numbers.reduce((total, num) => total + num, 0);
+}
+console.log(sum(1, 2, 3, 4, 5));
+
+// syntax for spread operator
+const arr1 = [1, 2, 3];
+const arr2 = [4, 5, 6];
+
+const combined = [...arr1, ...arr2];
+console.log(combined);
