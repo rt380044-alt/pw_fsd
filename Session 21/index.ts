@@ -6,7 +6,7 @@ try {
     console.log("Inside try block");
     let result = 10 / 0;
     console.log(result);
-} catch (error) {
+} catch (error: any) {
     console.log("An error occurred:", error.message);
 } finally {
     console.log("Finally block executed");
@@ -14,7 +14,7 @@ try {
 
 try{
     throw new Error("This is a custom error");
-} catch (error) {
+} catch (error: any) {
     console.log("An error occurred:", error.message);
 } finally {
     console.log("Finally block executed");
@@ -23,7 +23,7 @@ try{
 try {
     let obj: any = null;
     console.log(obj.property); // This will throw an error
-} catch (error) {
+} catch (error: any) {
     console.log("An error occurred:", error.message);
 } finally {
     console.log("Finally block executed");
@@ -52,7 +52,7 @@ try {
     }
     let data = await response.json();
     console.log(data);
-} catch (error) {
+} catch (error: any) {
     console.error("An error occurred:", error.message);
 }
 
@@ -64,7 +64,7 @@ try {
     }
     let data = await response.json();
     console.log(data);
-} catch (error) {
+} catch (error: any) {
     console.error("An error occurred:", error.message);
 }
 
@@ -76,13 +76,13 @@ try {
     }
     let data = await response.json();
     console.log(data);
-} catch (error) {
+} catch (error: any) {
     console.error("An error occurred:", error.message);
 }
-const user = null;
+const user:any = null;
 try {
-    console.log(user.name); // This will throw an error
-} catch (error) {
+    console.log(user?.name); // This will throw an error
+} catch (error: any) {
     console.error("An error occurred:", error.message);
 }
 
@@ -118,3 +118,4 @@ console.log(parsedData.age); // Output: 30
 
 const jsonString = JSON.stringify(parsedData);
 console.log(jsonString); // Output: {"name":"John","age":30}
+export {};
