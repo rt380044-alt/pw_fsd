@@ -116,6 +116,37 @@ const parsedData = JSON.parse(jsonData);
 console.log(parsedData.name); // Output: John
 console.log(parsedData.age); // Output: 30
 
+// Accessing properties using bracket notation
+const propertyName = "name";
+console.log(parsedData[propertyName]); // Output: John
+
+// Accessing properties using dot notation
+console.log(parsedData.name); // Output: John
+console.log(parsedData.age); // Output: 30
+
+// Accessing properties using bracket notation with variables
+const ageProperty = "age";
+console.log(parsedData[ageProperty]); // Output: 30
+
+// Accessing properties using bracket notation with string literals
+console.log(parsedData["name"]);
+
+// Accessing properties using bracket notation with string literals
+console.log(parsedData["age"]); // Output: 30
+
+// Accessing properties using bracket notation with variables
+const nameProperty = "name";
+console.log(parsedData[nameProperty]); // Output: John
+
+// Accessing properties using bracket notation with variables
+const ageProperty2 = "age";
+console.log(parsedData[ageProperty2]); // Output: 30
+
+// Get
+console.log(parsedData["name"]); // Output: John
+console.log(parsedData["age"]); // Output: 30
+
+
 const jsonString = JSON.stringify(parsedData);
 console.log(jsonString); // Output: {"name":"John","age":30}
 export {};
