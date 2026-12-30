@@ -3,7 +3,7 @@
 // Properties - Data stored in an objeect
 // Methods - Functions defined inside a class
 
-class User {
+class User1 {
     name: string;
     age: number;
 
@@ -18,7 +18,7 @@ class User {
 }
 
 const user1 = new User("ritik", 26);
-const user2 = new User("Amit", 23);
+const user = new User("Amit", 23);
 
 user1.greet();
 user1.greet();
@@ -38,7 +38,7 @@ user1.greet();
 
 // With Parameter properties
 
-class Product {
+class Product1 {
     constructor(
         public name: string,
         public price: number,

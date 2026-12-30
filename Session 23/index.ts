@@ -6,7 +6,7 @@ value = "Hello";
 value = 42;
 
 // Example of with union type
-function displayValue(value: string | number): void {
+function displayValue1(value: string | number): void {
     if (typeof value === "string") {
         console.log(value.toUpperCase());
     } else {
@@ -15,8 +15,8 @@ function displayValue(value: string | number): void {
 }
 
 type id = string | number;
-let userId: id = "user123";
-userId = 456;
+let userId1: id = "user123";
+userId1 = 456;
 console.log(userId);
 
 // Generic fxns
@@ -140,7 +140,7 @@ const permission = {
 // K -> keys ka type
 // V -> values ka type
 
-type UserRples = "admin" | "editor" | "viewer";
+type UserRoles = "admin" | "editor" | "viewer";
 
 const permissions: Record<UserRoles, boolean> = {
     admin: true,
@@ -155,3 +155,4 @@ const themes: Record<ThemeMode, string> = {
     dark: "black",
     system: "white|black",
 };
+export {};
