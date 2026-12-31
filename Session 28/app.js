@@ -18,3 +18,13 @@ rl.question("What is your name?", (name) =>{
     rl.close();
 });
 
+import fs from "node.fs"
+
+const data = fs.readFileSync("notes.txt", "utf-8")
+console.log(data);
+
+fs.writeFileSync("notes.txt", "Hello Node.js");
+console.log("File written successfully");
+
+
+
